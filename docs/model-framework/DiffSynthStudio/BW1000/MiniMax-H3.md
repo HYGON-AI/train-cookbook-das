@@ -22,19 +22,19 @@ path/to/models/
 ```
 
 ## 运行
-修改 `examples-hcu/MiniMax-H3/**/MiniMax-H3-Ref2VA.sh` 中的 `DIFFSYNTH_MODEL_BASE_PATH` 为容器内模型根目录的绝对路径`path/to/models/`，直接运行以下命令即可。
+运行时用 `DIFFSYNTH_MODEL_BASE_PATH` 指定容器内模型根目录的绝对路径。以下以 `/data/models/` 为例。
 
 ### Ref2VA LoRA 微调（单机 8 卡）
 
 ```bash
 cd /data/DiffSynth-Studio-das
-DIFFSYNTH_FA_GPU_CACHE_LAYERS=50 bash examples-hcu/MiniMax-H3/lora/MiniMax-H3-Ref2VA.sh
+DIFFSYNTH_MODEL_BASE_PATH=/data/models/ bash examples-hcu/MiniMax-H3/lora/MiniMax-H3-Ref2VA.sh
 ```
 ### Ref2VA 全量 微调（单机 8 卡）
 
 ```bash
 cd /data/DiffSynth-Studio-das
-DIFFSYNTH_CPU_ADAM_PIPELINE=fused DIFFSYNTH_FA_GPU_CACHE_LAYERS=20 bash examples-hcu/MiniMax-H3/full/MiniMax-H3-Ref2VA.sh
+DIFFSYNTH_MODEL_BASE_PATH=/data/models/ bash examples-hcu/MiniMax-H3/full/MiniMax-H3-Ref2VA.sh
 ```
 > **注：** 以上脚本均已固定随机种子（seed=42），并预设了训练所需的主要参数，可直接用于复现实验结果。如需调整训练配置，可在脚本中修改对应参数。
 

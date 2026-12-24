@@ -1,4 +1,4 @@
-# GLM-5
+# GLM-5.x
 
 ## 模型简介
 
@@ -38,12 +38,12 @@ GLM-5 是采用 MoE、MLA/DSA 稀疏注意力和 MTP 的大语言模型。
       <td align="center"><a href="https://github.com/HYGON-AI/Megatron-bridge-das/blob/main/examples/glm/train_glm52_pretrain.sh">link</a></td>
     </tr>
     <tr>
-      <td>GLM-5.3（4层）</td>
+      <td><a href="https://www.modelscope.cn/models/ZhipuAI/GLM-5.3-Flash">GLM-5.3-Flash</a>（SFT）</td>
       <td>megatron-bridge</td>
-      <td>BF16</td><td>harbor.sourcefind.cn:5443/hcu/admin/base/custom:megatron0.19.2-ubuntu22.04-dtk2610-py3.12-1009</td>
-      <td>32</td>
-      <td>4096</td>
-      <td align="center"><a href="https://github.com/HYGON-AI/Megatron-bridge-das/blob/main/examples/glm/train_glm53_pretrain.sh">link</a></td>
+      <td>BF16</td><td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-20261215-0914</td>
+      <td>1152</td>
+      <td>4096 / 8192</td>
+      <td align="center"><a href="https://github.com/HYGON-AI/Megatron-bridge-das/blob/abf4d35ad45e2ccb0513496c28f4551960b2b602/examples_hcu/glm53_flash/train_glm53_flash_sft.sh">sft</a></td>
     </tr>
   </tbody>
 </table>
@@ -84,5 +84,5 @@ GLM-5 是采用 MoE、MLA/DSA 稀疏注意力和 MTP 的大语言模型。
 
 ## HCU 适配注意
 
-- 当前性能记录使用 7 层、32 专家的验证配置
+- GLM-5.2 为 7 层验证配置，GLM-5.3-Flash 为完整语言模型 SFT。
 - DSA 使用 HIP 后端，MoE 使用 DeepEP

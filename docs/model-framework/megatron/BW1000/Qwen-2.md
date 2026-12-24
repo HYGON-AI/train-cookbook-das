@@ -31,27 +31,30 @@ Qwen2 和 Qwen2.5 是阿里通义千问第二代大语言模型，支持 0.5B ~ 
   <tbody>
     <tr>
       <td>Qwen2-0.5B</td>
-      <td>-</td>
-      <td>-</td><td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td align="center">正在适配</td>
+      <td>megatron-lm</td>
+      <td>BF16</td>
+      <td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-sf_b075-20261204-1146</td>
+      <td>8</td>
+      <td>4096</td>
+      <td align="center"><a href="https://github.com/HYGON-AI/Megatron-LM-das/blob/core_v0.19.2/examples/qwen2/train_qwen2_0.5B.sh">train_qwen2_0.5B.sh</a></td>
     </tr>
     <tr>
       <td>Qwen2-1.5B</td>
-      <td>-</td>
-      <td>-</td><td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td align="center">正在适配</td>
+      <td>megatron-lm</td>
+      <td>BF16</td>
+      <td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-sf_b075-20261204-1146</td>
+      <td>8</td>
+      <td>4096</td>
+      <td align="center"><a href="https://github.com/HYGON-AI/Megatron-LM-das/blob/core_v0.19.2/examples/qwen2/train_qwen2_1.5B.sh">train_qwen2_1.5B.sh</a></td>
     </tr>
     <tr>
       <td>Qwen2-7B</td>
-      <td>-</td>
-      <td>-</td><td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td align="center">正在适配</td>
+      <td>megatron-lm</td>
+      <td>BF16</td>
+      <td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-sf_b075-20261204-1146</td>
+      <td>8</td>
+      <td>4096</td>
+      <td align="center"><a href="https://github.com/HYGON-AI/Megatron-LM-das/blob/core_v0.19.2/examples/qwen2/train_qwen2_7B.sh">train_qwen2_7B.sh</a></td>
     </tr>
     <tr>
       <td>Qwen2-72B</td>
@@ -63,19 +66,21 @@ Qwen2 和 Qwen2.5 是阿里通义千问第二代大语言模型，支持 0.5B ~ 
     </tr>
     <tr>
       <td>Qwen2.5-0.5B</td>
-      <td>-</td>
-      <td>-</td><td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td align="center">正在适配</td>
+      <td>megatron-lm</td>
+      <td>BF16</td>
+      <td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-sf_b075-20261204-1146</td>
+      <td>8</td>
+      <td>4096</td>
+      <td align="center"><a href="https://github.com/HYGON-AI/Megatron-LM-das/blob/core_v0.19.2/examples/qwen2/train_qwen25_0.5B.sh">train_qwen25_0.5B.sh</a></td>
     </tr>
     <tr>
       <td>Qwen2.5-1.5B</td>
-      <td>-</td>
-      <td>-</td><td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td align="center">正在适配</td>
+      <td>megatron-lm</td>
+      <td>BF16</td>
+      <td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-sf_b075-20261204-1146</td>
+      <td>8</td>
+      <td>4096</td>
+      <td align="center"><a href="https://github.com/HYGON-AI/Megatron-LM-das/blob/core_v0.19.2/examples/qwen2/train_qwen25_1.5B.sh">train_qwen25_1.5B.sh</a></td>
     </tr>
     <tr>
       <td><a href="https://www.modelscope.cn/models/Qwen/Qwen2.5-3B">Qwen2.5-3B</a></td>
@@ -103,11 +108,12 @@ Qwen2 和 Qwen2.5 是阿里通义千问第二代大语言模型，支持 0.5B ~ 
     </tr>
     <tr>
       <td>Qwen2.5-32B</td>
-      <td>-</td>
-      <td>-</td><td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td align="center">正在适配</td>
+      <td>megatron-lm</td>
+      <td>BF16</td>
+      <td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-sf_b075-20261204-1146</td>
+      <td>16</td>
+      <td>4096</td>
+      <td align="center"><a href="https://github.com/HYGON-AI/Megatron-LM-das/blob/core_v0.19.2/examples/qwen2/train_qwen25_32B.sh">train_qwen25_32B.sh</a></td>
     </tr>
     <tr>
       <td><a href="https://www.modelscope.cn/models/Qwen/Qwen2.5-72B">Qwen2.5-72B</a></td>

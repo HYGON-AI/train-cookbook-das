@@ -85,6 +85,22 @@ Qwen3.5 是阿里通义千问第三代多模态理解模型，支持 2B ~ 397B �
       <td>256</td>
       <td align="center"><a href="https://github.com/HYGON-AI/Megatron-bridge-das/blob/main/examples/qwen/train_qwen3_vl_sft.sh">link</a></td>
     </tr>
+    <tr>
+      <td><a href="https://www.modelscope.cn/models/Qwen/Qwen3.5-122B-A10B">Qwen3.5-122B-A10B</a></td>
+      <td>megatron-bridge</td>
+      <td>BF16</td><td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-20261215-0914</td>
+      <td>128</td>
+      <td>6144</td>
+      <td align="center"><a href="https://github.com/HYGON-AI/Megatron-bridge-das/blob/a97d7cba73fbdefa324def16fef4db764017fed8/examples/qwen/train_qwen35_text_pretrain.sh">pretrain</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.modelscope.cn/models/Qwen/Qwen3.5-397B-A17B">Qwen3.5-397B-A17B</a></td>
+      <td>megatron-bridge</td>
+      <td>BF16</td><td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-20261215-0914</td>
+      <td>384</td>
+      <td>4096</td>
+      <td align="center"><a href="https://github.com/HYGON-AI/Megatron-bridge-das/blob/a97d7cba73fbdefa324def16fef4db764017fed8/examples/qwen/train_qwen35_text_pretrain.sh">pretrain</a></td>
+    </tr>
   </tbody>
 </table>
 
@@ -116,6 +132,6 @@ Qwen3.5 是阿里通义千问第三代多模态理解模型，支持 2B ~ 397B �
 
 ## HCU 适配注意
 
-- Qwen3.5-VL 原生支持 bf16，在 HCU 上运行稳定
+- 122B 和 397B 的 Megatron-Bridge 示例为纯文本预训练。
 - MoE 模型的激活参数很小，实际显存需求低于同等 dense 模型
 - VLM模型存在前置的vision model, 对pp1的显存需求更高

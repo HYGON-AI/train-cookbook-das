@@ -31,27 +31,30 @@ Qwen3 是阿里通义千问第三代大语言模型，支持 0.6B ~ 235B 多种�
   <tbody>
     <tr>
       <td>Qwen3-0.6B</td>
-      <td>-</td>
-      <td>-</td><td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td align="center">正在适配</td>
+      <td>megatron-lm</td>
+      <td>BF16</td>
+      <td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-sf_b075-20261204-1146</td>
+      <td>8</td>
+      <td>4096</td>
+      <td align="center"><a href="https://github.com/HYGON-AI/Megatron-LM-das/blob/core_v0.19.2/examples/qwen3/train_qwen3_0.6B.sh">train_qwen3_0.6B.sh</a></td>
     </tr>
     <tr>
       <td>Qwen3-1.7B</td>
-      <td>-</td>
-      <td>-</td><td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td align="center">正在适配</td>
+      <td>megatron-lm</td>
+      <td>BF16</td>
+      <td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-sf_b075-20261204-1146</td>
+      <td>8</td>
+      <td>4096</td>
+      <td align="center"><a href="https://github.com/HYGON-AI/Megatron-LM-das/blob/core_v0.19.2/examples/qwen3/train_qwen3_1.7B.sh">train_qwen3_1.7B.sh</a></td>
     </tr>
     <tr>
       <td>Qwen3-4B</td>
-      <td>-</td>
-      <td>-</td><td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td align="center">正在适配</td>
+      <td>megatron-lm</td>
+      <td>BF16</td>
+      <td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-sf_b075-20261204-1146</td>
+      <td>8</td>
+      <td>4096</td>
+      <td align="center"><a href="https://github.com/HYGON-AI/Megatron-LM-das/blob/core_v0.19.2/examples/qwen3/train_qwen3_4B.sh">train_qwen3_4B.sh</a></td>
     </tr>
     <tr>
       <td><a href="https://www.modelscope.cn/models/Qwen/Qwen3-8B">Qwen3-8B</a></td>
@@ -88,10 +91,10 @@ Qwen3 是阿里通义千问第三代大语言模型，支持 0.6B ~ 235B 多种�
     <tr>
       <td><a href="https://www.modelscope.cn/models/Qwen/Qwen3-235B-A22B">Qwen3-235B-A22B</a></td>
       <td>megatron-lm</td>
-      <td>BF16</td><td>harbor.sourcefind.cn:5443/hcu/admin/base/custom:megatron0.19.2-ubuntu22.04-dtk2610-py3.12-1009</td>
-      <td>128</td>
-      <td>4096</td>
-      <td align="center">-</td>
+      <td>BF16</td><td>megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-20261215-0914</td>
+      <td>256</td>
+      <td>8192</td>
+      <td align="center"><a href="https://github.com/HYGON-AI/Megatron-LM-das/blob/9fed16aaed52bae99058af402c53270e39df9fc8/examples/qwen3/train_qwen3_235B.sh">pretrain</a></td>
     </tr>
   </tbody>
 </table>
