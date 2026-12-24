@@ -44,7 +44,7 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan="17">Large Language Models (LLM)</td>
+      <td rowspan="16">Large Language Models (LLM)</td>
       <td>DeepSeek v3</td>
       <td align="center"><a href="docs/model-framework/megatron/BW1000/DeepSeek-3.md">✅</a></td>
       <td align="center"><a href="docs/model-framework/megatron/BW1100/DeepSeek-3.md">✅</a></td>
@@ -56,20 +56,9 @@
       <td align="center">-</td>
     </tr>
     <tr>
-      <td>DeepSeek v4</td>
+      <td>DeepSeek v4/4.1</td>
       <td align="center"><a href="docs/model-framework/megatron/BW1000/DeepSeek-4.md">✅</a></td>
-      <td align="center">🚧</td>
-      <td align="center">-</td>
-      <td align="center">-</td>
-      <td align="center">-</td>
-      <td align="center">-</td>
-      <td align="center">-</td>
-      <td align="center">-</td>
-    </tr>
-    <tr>
-      <td>Gemma 2</td>
-      <td align="center">-</td>
-      <td align="center">-</td>
+      <td align="center"><a href="docs/model-framework/megatron/BW1100/DeepSeek-4.md">✅</a></td>
       <td align="center">-</td>
       <td align="center">-</td>
       <td align="center">-</td>
@@ -101,8 +90,8 @@
     </tr>
     <tr>
       <td>GLM-5/5.1/5.2/5.3</td>
-      <td align="center"><a href="docs/model-framework/megatron/BW1000/GLM-5.md">✅</a></td>
-      <td align="center"><a href="docs/model-framework/megatron/BW1100/GLM-5.md">✅</a></td>
+      <td align="center"><a href="docs/model-framework/megatron/BW1000/GLM-5.x.md">✅</a></td>
+      <td align="center"><a href="docs/model-framework/megatron/BW1100/GLM-5.x.md">✅</a></td>
       <td align="center">-</td>
       <td align="center">-</td>
       <td align="center">-</td>
@@ -133,7 +122,7 @@
       <td align="center">-</td>
     </tr>
     <tr>
-      <td>Kimi K2</td>
+      <td>Kimi K2/k3</td>
       <td align="center">-</td>
       <td align="center">-</td>
       <td align="center">-</td>
@@ -210,6 +199,17 @@
       <td align="center">-</td>
     </tr>
     <tr>
+      <td>Qwen4</td>
+      <td align="center"><a href="docs/model-framework/megatron/BW1000/Qwen-4.md">✅</a></td>
+      <td align="center">🚧</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+    </tr>
+    <tr>
       <td>MiniMax-M3</td>
       <td align="center"><a href="docs/model-framework/megatron/BW1000/MiniMax-M3.md">✅</a></td>
       <td align="center"><a href="docs/model-framework/megatron/BW1100/MiniMax-M3.md">✅</a></td>
@@ -223,7 +223,7 @@
   </tbody>
   <tbody>
     <tr>
-      <td rowspan="6">Vision Language Models (VLM)</td>
+      <td rowspan="5">Vision Language Models (VLM)</td>
       <td>Gemma 3-VL</td>
       <td align="center"><a href="docs/model-framework/megatron/BW1000/Gemma-3-VL.md">✅</a></td>
       <td align="center">🚧</td>
@@ -236,17 +236,6 @@
     </tr>
     <tr>
       <td>Gemma 4-VL</td>
-      <td align="center">-</td>
-      <td align="center">-</td>
-      <td align="center">-</td>
-      <td align="center">-</td>
-      <td align="center">-</td>
-      <td align="center">-</td>
-      <td align="center">-</td>
-      <td align="center">-</td>
-    </tr>
-    <tr>
-      <td>GLM 4.5-VL</td>
       <td align="center">-</td>
       <td align="center">-</td>
       <td align="center">-</td>
@@ -308,7 +297,7 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan="14">Omni-modal Generation Model</td>
+      <td rowspan="1">Omni-modal Generation Model</td>
       <td>MiniMax-H3</td>
       <td align="center"><a href="docs/model-framework/DiffSynthStudio/BW1000/MiniMax-H3.md">✅</a></td>
       <td align="center">-</td>
@@ -396,7 +385,7 @@
 - [Megatron-LM-das 快速开始](https://github.com/HYGON-AI/Megatron-LM-das)。
 - [Verl-das 快速开始](https://github.com/HYGON-AI/verl-das)。
 - [Slime-das 快速开始](docs/framework/slime-das.md)。
-- [ms-swift 快速开始(暂无)]()。
+- [ms-swift 快速开始](https://developer.sourcefind.cn/codes/OpenDAS/ms-swift-das)。
 - [megatron-bridge-das 快速开始](https://github.com/HYGON-AI/Megatron-bridge-das/tree/main)。
 - [llamafactory 快速开始(暂无)]()。
 - [mmcv 快速开始(暂无)]()。

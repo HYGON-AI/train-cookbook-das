@@ -1,0 +1,7 @@
+[submodule "skills/hcu-train-bench-skill"]
+	path = skills/hcu-train-bench-skill
+	url = https://github.com/1074224619/hcu-train-bench-skill.git
+	branch = main
+[submodule "skills/HCU-TrainFlow"]
+	path = skills/HCU-TrainFlow
+	url = https://github.com/yuguo-Jack/HCU-TrainFlow.git

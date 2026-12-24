@@ -37,6 +37,14 @@ MiniMax-M3 是一个原生多模态模型，支持 1M 上下文长度。其总�
       <td>4096</td>
       <td align="center"><a href="https://github.com/HYGON-AI/Megatron-bridge-das/blob/main/examples/minimax/train_minimax_m3_pretrain.sh">link</a></td>
     </tr>
+    <tr>
+      <td><a href="https://www.modelscope.cn/models/MiniMax/MiniMax-M3">MiniMax-M3</a>（60 层文本）</td>
+      <td>megatron-bridge</td>
+      <td>BF16</td><td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-20261215-0914</td>
+      <td>384</td>
+      <td>6144</td>
+      <td align="center"><a href="https://github.com/HYGON-AI/Megatron-bridge-das/blob/a97d7cba73fbdefa324def16fef4db764017fed8/examples/minimax/train_minimax_m3_pretrain.sh">pretrain</a></td>
+    </tr>
   </tbody>
 </table>
 
@@ -68,5 +76,4 @@ MiniMax-M3 是一个原生多模态模型，支持 1M 上下文长度。其总�
 
 ## HCU 适配注意
 
-- DeepSeek-V3 原生支持 bf16，在 HCU 上运行稳定
-- DeepSeek-V3 只有一个671B的版本
+- 16 卡配置用于 2 层验证，384 卡配置覆盖完整的 60 层文本主干。

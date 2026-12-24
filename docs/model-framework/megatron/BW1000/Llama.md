@@ -32,7 +32,7 @@ Llama2 和 Llama3 是 Meta 开源的大语言模型，均为dense模型，支持
     <tr>
       <td><a href="https://www.modelscope.cn/models/LLM-Research/llama-2-7b">llama2-7B</a></td>
       <td>megatron-lm</td>
-      <td>BF16</td><td>harbor.sourcefind.cn:5443/dcu/admin/base/custom:mbridge-0.6.0-ubuntu22.04-dtk2604-py3.12-20260909-1017</td>
+      <td>BF16</td><td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-20261215-0914</td>
       <td>8</td>
       <td>4096</td>
       <td align="center"><a href="https://github.com/HYGON-AI/Megatron-LM-das/tree/core_v0.18.2/examples/llama2">link</a></td>
@@ -40,7 +40,7 @@ Llama2 和 Llama3 是 Meta 开源的大语言模型，均为dense模型，支持
     <tr>
       <td><a href="https://www.modelscope.cn/models/shakechen/Llama-2-13b">llama2-13B</a></td>
       <td>megatron-lm</td>
-      <td>BF16</td><td>harbor.sourcefind.cn:5443/dcu/admin/base/custom:mbridge-0.6.0-ubuntu22.04-dtk2604-py3.12-20260909-1017</td>
+      <td>BF16</td><td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-20261215-0914</td>
       <td>8</td>
       <td>4096</td>
       <td align="center"><a href="https://github.com/HYGON-AI/Megatron-LM-das/tree/core_v0.18.2/examples/llama2">link</a></td>
@@ -48,7 +48,7 @@ Llama2 和 Llama3 是 Meta 开源的大语言模型，均为dense模型，支持
     <tr>
       <td><a href="https://huggingface.co/meta-llama/Llama-2-70b">llama2-70B</a></td>
       <td>megatron-lm</td>
-      <td>BF16</td><td>harbor.sourcefind.cn:5443/dcu/admin/base/custom:mbridge-0.6.0-ubuntu22.04-dtk2604-py3.12-20260909-1017</td>
+      <td>BF16</td><td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-20261215-0914</td>
       <td>64</td>
       <td>4096</td>
       <td align="center"><a href="https://github.com/HYGON-AI/Megatron-LM-das/tree/core_v0.18.2/examples/llama2">link</a></td>
@@ -56,7 +56,7 @@ Llama2 和 Llama3 是 Meta 开源的大语言模型，均为dense模型，支持
     <tr>
       <td><a href="https://www.modelscope.cn/models/LLM-Research/Meta-Llama-3-8B">llama3-8B</a></td>
       <td>megatron-lm</td>
-      <td>BF16</td><td>harbor.sourcefind.cn:5443/dcu/admin/base/custom:mbridge-0.6.0-ubuntu22.04-dtk2604-py3.12-20260909-1017</td>
+      <td>BF16</td><td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-20261215-0914</td>
       <td>8</td>
       <td>4096</td>
       <td align="center"><a href="https://github.com/HYGON-AI/Megatron-LM-das/tree/core_v0.18.2/examples/llama3">link</a></td>
@@ -65,7 +65,7 @@ Llama2 和 Llama3 是 Meta 开源的大语言模型，均为dense模型，支持
     <tr>
       <td><a href="https://www.modelscope.cn/models/LLM-Research/Meta-Llama-3-70B">llama3-70B</a></td>
       <td>megatron-lm</td>
-      <td>BF16</td><td>harbor.sourcefind.cn:5443/dcu/admin/base/custom:mbridge-0.6.0-ubuntu22.04-dtk2604-py3.12-20260909-1017</td>
+      <td>BF16</td><td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-20261215-0914</td>
       <td>64</td>
       <td>4096</td>
       <td align="center"><a href="https://github.com/HYGON-AI/Megatron-LM-das/tree/core_v0.18.2/examples/llama3">link</a></td>
@@ -73,7 +73,7 @@ Llama2 和 Llama3 是 Meta 开源的大语言模型，均为dense模型，支持
     <tr>
       <td><a href="https://www.modelscope.cn/models/LLM-Research/Meta-Llama-3.1-405B">llama3-405B</a></td>
       <td>megatron-lm</td>
-      <td>BF16</td><td>harbor.sourcefind.cn:5443/dcu/admin/base/custom:mbridge-0.6.0-ubuntu22.04-dtk2604-py3.12-20260909-1017</td>
+      <td>BF16</td><td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-20261215-0914</td>
       <td>512</td>
       <td>4096</td>
       <td align="center"><a href="https://github.com/HYGON-AI/Megatron-LM-das/tree/core_v0.18.2/examples/llama3">link</a></td>
@@ -99,7 +99,7 @@ Llama2 和 Llama3 是 Meta 开源的大语言模型，均为dense模型，支持
     <tr>
       <td><a href="https://www.modelscope.cn/models/LLM-Research/llama-2-7b">llama2-7B</a></td>
       <td>megatron-bridge</td>
-      <td>BF16</td><td>harbor.sourcefind.cn:5443/dcu/admin/base/custom:mbridge-0.6.0-ubuntu22.04-dtk2604-py3.12-20260909-1017</td>
+      <td>BF16</td><td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-20261215-0914</td>
       <td>8</td>
       <td>4096</td>
       <td align="center"></td>

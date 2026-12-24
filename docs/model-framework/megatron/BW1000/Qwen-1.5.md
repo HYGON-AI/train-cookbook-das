@@ -2,7 +2,7 @@
 
 ## 模型简介
 
-Qwen1.5 是阿里通义千问第一代大语言模型，支持 14B ~ 32B 多种参数规模。
+Qwen1.5 是阿里通义千问第一代大语言模型，支持 7B ~ 32B 多种参数规模。
 
 ## 使用示例
 1. 根据所用框架 查看对应框架的快速开始
@@ -29,6 +29,15 @@ Qwen1.5 是阿里通义千问第一代大语言模型，支持 14B ~ 32B 多种�
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>Qwen1.5-7B</td>
+      <td>megatron-lm</td>
+      <td>BF16</td>
+      <td>42.228.13.241:5000/jenkins/model_test_env/megatron:0.19.2-ubuntu22.04-dtk2610-py3.12-sf_b075-20261204-1146</td>
+      <td>8</td>
+      <td>4096</td>
+      <td align="center"><a href="https://github.com/HYGON-AI/Megatron-LM-das/blob/core_v0.19.2/examples/qwen1.5/train_qwen1.5_7B.sh">train_qwen1.5_7B.sh</a></td>
+    </tr>
     <tr>
       <td><a href="https://www.modelscope.cn/models/Qwen/Qwen1.5-14B">Qwen1.5-14B</a></td>
       <td>megatron-lm</td>
